@@ -1,0 +1,163 @@
+*{
+    margin:0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family:sans-serif;
+}
+body{
+    background-color: #f9fafc;
+    color: #222;
+    line-height: 1.6;
+    margin: 0;
+    background: linear-gradient(135deg,#f9f9ff,#eef5ff,#ffffff);
+    min-height: 100vh;
+}
+nav{
+    position: sticky;
+    top: 0;
+    background: rgba(0,0,0,0.4);
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    z-index: 1000;
+}
+nav h2{
+    font-size: 22px;
+    font-weight: bold;
+    color: #0077ff;
+}
+ nav ul{
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+a{
+    color:#333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+a:hover{
+    color:#0077ff;
+}
+
+
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #111;
+    color: white;
+    margin-top: 40px;
+    
+}
+@media(max-width:768px){
+    header{
+        padding: 20px;
+        flex-direction: column;
+    }
+}
+nav{
+    margin-top: 10px;
+}
+.section{
+    text-align: center;
+    padding: 100px 20px;
+    max-width: 900px;
+    margin: auto;
+    margin-bottom: 60px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+.section h2{
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #0077ff;
+}
+.section h1{
+    font-size: 45px;
+    font-weight: bold;
+}
+.section p{
+    font-size: 18px;
+    margin-top: 10px;
+    color: gray;
+}
+.section button{
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: #0077ff;
+    color: white;
+    border: none;
+    border-radius:8px ;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+.section button:hover{
+    background: #005ad1;
+}
+.skills-box{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+}
+.skills{
+    flex: 1;
+    min-width: 200px;
+    padding: 25px;
+    background: #f1f7ff;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.0.8);
+    transition: 0.3s;
+    cursor: pointer;
+
+}
+.skills h3{
+    font-size: 22px;
+    margin-bottom: 8px;
+    color: #0077ff;
+}
+.skills p{
+    color: gray;
+    font-size: 15px;
+}
+.skills:hover{
+    transform: translateY(-8px);
+    background-color: #0077ff;
+    color: white;
+}
+.skills:hover h3{
+    color: white;
+}
+.skills:hover p{
+    color: #eee;
+}
+.project-grid{
+    padding: 20px;
+    margin-top: 15px;
+    border-left: 5px solid #0077ff;
+    background: #f9f9f9;
+    border-radius: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
